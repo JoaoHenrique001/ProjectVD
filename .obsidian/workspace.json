@@ -11,10 +11,14 @@
             "id": "62237a562c3a4423",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Remote Editors Academy/Conteudo.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "Conteudo"
             }
           }
         ]
@@ -173,12 +177,16 @@
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "bases:Crear nueva base": false,
+      "command-palette:Abrir paleta de comandos": false
     }
   },
   "active": "79f791084492a7b5",
   "lastOpenFiles": [
+    "Roadmap",
+    "Sem título.md",
+    "Remote Editors Academy/Conteudo.md",
+    "Remote Editors Academy",
     "Sin nombre",
     "Roadmap",
     "Bienvenido.md",
