@@ -11,10 +11,12 @@
             "id": "62237a562c3a4423",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "video",
+              "state": {
+                "file": "Remote Editors Academy/taticas de edição/2026-03-18 21-37-41.mkv"
+              },
               "icon": "lucide-file",
-              "title": "Nueva pestaña"
+              "title": "2026-03-18 21-37-41"
             }
           }
         ]
@@ -179,6 +181,8 @@
   },
   "active": "79f791084492a7b5",
   "lastOpenFiles": [
+    "Remote Editors Academy/taticas de edição/2026-03-18 21-37-41.mkv",
+    "Remote Editors Academy/taticas de edição",
     "Sin nombre",
     "Roadmap",
     "Bienvenido.md",
