@@ -36,6 +36,7 @@
 	- ao segurar ==alt==, na seleção de um elemento podemos duplicar o mesmo
 	- ==<== esse é pessoal antes ele era ==alt supr== ou ==delete==, ele obviamente deletava o elemento porem a diferença é que ele faz gap(uni) dois elementos de uma só vez sem ter que ir em sequence e ter que fazer close gap
 	- ==m== posso configurar marcadores
+	- nos botões laterais do mouse colocarei os atalhos de controle de velocidade de previsualizção que são originalmente j e l
 - o mais importante é o método de edição e a organização das pista onde separamos por atos o que vai ser feito na edição, no exemplo do Victor(vídeo estilo de introdução para prender a atenção do telespectador) ele começa:
 	1. cortando as partes mais importantes
 	2. legendando partes onde não havera webcam(no caso o cara com quem ele trabalha nao olha na camera isso quer dizer que essa parte tera replays do que ocorrera na gameplay)
@@ -58,3 +59,13 @@
 	6. colocar musicas(o legal é que o premiere tem uma ferramenta de remix onde se extende a musica não sei se é por inteligencia artificial
 	7. agora ele vai adicionar efeitos visuais(acredito que de longe seja a parte mais dificil do tutorial pois essa parte demanda ter um senso critico para criar piadas,referencias e momentos engraçados no video, isso vai incluir efeitos sonoros,de imagen, etc)
 	8. depois disso o video é renderizado e mandado para uma plataforma chamada next.framer.io onde o chefe dele ira fazer uma revisão de coisas que ele gostaria de mudar na versão final(como se fosse uma revisão de codigo para aprovar um pull request no github) e ele vai alterando nas marcações de tempo do vídeo
+# Produtividade
+1. o 1º video fala sobre organização com um quadro branco, pode parecer besteria mas ele é bom por que te dá um rumo na vida/semana, pode serr que eu pegue um(pode parecer besteira más é um estimulo visual fisico que está sempre a vista, ao inves de termnos um celular ou computador onde temos que abrir um aplicativo para ver tais tarefas)
+2. o segundo é voltado pro trello tem alguns pontos interesantes
+	- ele não usa o trello como corriqueiro de tarefas por fazer,fazendo e feitas, ele usa pra anotar por exemplo uma mensagem padrão, para enviar para possiveis clientes, com link e pessoas com quem trabalhou ao inves de perder tempo pensando na mensagem que pode mandar a qualquer cliente
+	- o mesmo vale para a forma de pagamento
+	- lá ele anota também os ganhos mensais e anuais, como por exemplo qual cliente pagou ele,quantos vídeos e quanto foi
+	- e um barra só pros clientes que ele trabalha
+3. por fim como receber ou enviar os videos dos clientes
+	- simplesmente por google drive, não tem segredo já trabalhamos assim
+	- tem tambem a opção do framer.io para revisão
