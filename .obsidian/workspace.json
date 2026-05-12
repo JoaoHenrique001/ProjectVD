@@ -11,12 +11,6 @@
             "id": "62237a562c3a4423",
             "type": "leaf",
             "state": {
-              "type": "video",
-              "state": {
-                "file": "Remote Editors Academy/taticas de edição/2026-03-18 21-37-41.mkv"
-              },
-              "icon": "lucide-file",
-              "title": "2026-03-18 21-37-41"
               "type": "markdown",
               "state": {
                 "file": "Remote Editors Academy/Conteudo.md",
@@ -183,22 +177,25 @@
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
-      "bases:Crear nueva base": false,
-      "command-palette:Abrir paleta de comandos": false
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
     }
   },
-  "active": "62237a562c3a4423",
+  "active": "79f791084492a7b5",
   "lastOpenFiles": [
     "Remote Editors Academy/taticas de edição/2026-03-18 21-37-41.mkv",
-    "Remote Editors Academy/taticas de edição",
-    "Roadmap",
-    "Sem título.md",
+    "Remote Editors Academy/taticas de edição/como adicionar efeito de destaque a um elemento do video com uma mascara e troca de posição.mkv",
     "Remote Editors Academy/Conteudo.md",
-    "Remote Editors Academy",
-    "Sin nombre",
-    "Roadmap",
+    "Mapa de prospeccão/Conteudo.md",
+    "Mapa de prospeccão",
+    "Remote Editors Academy/taticas de edição/como fazer efeito de destaque de barra de timer PARTE 2.mkv",
+    "Remote Editors Academy/taticas de edição/como fazer efeito de destaque de barra de timer PARTE 1.mkv",
+    "Remote Editors Academy/taticas de edição/2026-04-23 13-40-29.mkv",
+    "Remote Editors Academy/taticas de edição/2026-04-23 13-32-25.mkv",
+    "Remote Editors Academy/taticas de edição/como adicionar efeito de tremida.mkv",
+    "Remote Editors Academy/taticas de edição/2026-04-23 13-09-03.mkv",
+    "Remote Editors Academy/taticas de edição/como fazer efeito camera lenta.mkv",
     "Bienvenido.md",
-    "Sin título.md",
-    "Remote Editors Academy"
+    "Sin título.md"
   ]
 }
