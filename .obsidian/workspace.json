@@ -1,14 +1,14 @@
 {
   "main": {
-    "id": "d77d653e1638d616",
+    "id": "ded784ff90d9a948",
     "type": "split",
     "children": [
       {
-        "id": "c3513f91a1ba86df",
+        "id": "5fda266ee3cef023",
         "type": "tabs",
         "children": [
           {
-            "id": "62237a562c3a4423",
+            "id": "10b89ac52f17ab47",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "f38c9c2268e31f16",
+    "id": "a8afc5021675389c",
     "type": "split",
     "children": [
       {
-        "id": "e58a9418b1f6d6d4",
+        "id": "fb022bb405ff5b68",
         "type": "tabs",
         "children": [
           {
-            "id": "79f791084492a7b5",
+            "id": "b4f80ff0854f48b4",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -48,7 +48,7 @@
             }
           },
           {
-            "id": "20b22d3390c200bf",
+            "id": "81b7ab1cf4cf30ed",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -65,7 +65,7 @@
             }
           },
           {
-            "id": "a29d33b9c921afe7",
+            "id": "7b0bedd0a2816973",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -81,19 +81,20 @@
     "width": 300
   },
   "right": {
-    "id": "c28bb7df99df3e75",
+    "id": "aa738b17132f5e55",
     "type": "split",
     "children": [
       {
-        "id": "213a7e6a4e6e1c39",
+        "id": "11ad718e72a41d9b",
         "type": "tabs",
         "children": [
           {
-            "id": "b14d75b23eca4448",
+            "id": "c10d91a5a3afeb26",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Remote Editors Academy/Conteudo.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,24 +104,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Enlaces entrantes"
+              "title": "Enlaces entrantes de Conteudo"
             }
           },
           {
-            "id": "8ee8c9ab1875e37a",
+            "id": "8e711e467dc26885",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Remote Editors Academy/Conteudo.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Enlaces salientes"
+              "title": "Enlaces salientes de Conteudo"
             }
           },
           {
-            "id": "bdc071362ae72358",
+            "id": "0e2d0a516284678d",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -135,7 +137,7 @@
             }
           },
           {
-            "id": "39a40793de5d13a7",
+            "id": "983076089d7b656d",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -149,18 +151,18 @@
             }
           },
           {
-            "id": "a4db9bd435d3fe54",
+            "id": "14b8b89d71b667d1",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sin título.md",
+                "file": "Remote Editors Academy/Conteudo.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema de Sin título"
+              "title": "Esquema de Conteudo"
             }
           }
         ]
@@ -177,22 +179,21 @@
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "templates:Insertar plantilla": false,
-      "bases:Crear nueva base": false,
-      "command-palette:Abrir paleta de comandos": false
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
     }
   },
-  "active": "62237a562c3a4423",
+  "active": "10b89ac52f17ab47",
   "lastOpenFiles": [
-    "Remote Editors Academy/taticas de edição/2026-03-18 21-37-41.mkv",
-    "Remote Editors Academy/taticas de edição",
-    "Roadmap",
-    "Sem título.md",
+    "Mapa de prospeccão/Conteudo.md",
     "Remote Editors Academy/Conteudo.md",
-    "Remote Editors Academy",
-    "Sin nombre",
-    "Roadmap",
-    "Bienvenido.md",
-    "Sin título.md",
-    "Remote Editors Academy"
+    "Remote Editors Academy/taticas de edição/como fazer efeito de destaque de barra de timer PARTE 2.mkv",
+    "Remote Editors Academy/taticas de edição/como fazer efeito de destaque de barra de timer PARTE 1.mkv",
+    "Remote Editors Academy/taticas de edição/como fazer efeito camera lenta.mkv",
+    "Remote Editors Academy/taticas de edição/como adicionar efeito de tremida.mkv",
+    "Remote Editors Academy/taticas de edição/como adicionar efeito de destaque a um elemento do video com uma mascara e troca de posição.mkv",
+    "Remote Editors Academy/taticas de edição/como adicionar uma parte em especifico do material sem ter que botar tudo e cortar .mkv",
+    "Mapa de prospeccão",
+    "Remote Editors Academy/taticas de edição"
   ]
 }
